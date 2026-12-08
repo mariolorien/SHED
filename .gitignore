@@ -1,0 +1,22 @@
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Research data and outputs
+data/
+results/
+figures/
+
+# Sensitive configuration
+.env
