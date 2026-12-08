@@ -1,0 +1,125 @@
+﻿source_variable,output_variable,measurement_type,original_label,numeric_code,respondent_count,coding_source
+FL0,FL0,ordinal,0. Not at all willing to take financial risks,0,2448,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,1,1,689,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,2,2,982,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,3,3,1453,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,4,4,1187,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,5,5,2346,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,6,6,1263,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,7,7,1374,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,8,8,669,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,9,9,176,2025 SHED codebook; FL0 endpoints from CSV labels
+FL0,FL0,ordinal,10. Very willing to take financial risks,10,347,2025 SHED codebook; FL0 endpoints from CSV labels
+ppgender,ppgender,binary,Male,1,6458,2025 SHED codebook
+ppgender,ppgender,binary,Female,2,6476,2025 SHED codebook
+ppeduc5,ppeduc5,ordinal,No high school diploma or GED,1,945,2025 SHED codebook
+ppeduc5,ppeduc5,ordinal,High school graduate (high school diploma or the equivalent GED),2,3206,2025 SHED codebook
+ppeduc5,ppeduc5,ordinal,Some college or Associate's degree,3,3359,2025 SHED codebook
+ppeduc5,ppeduc5,ordinal,Bachelor's degree,4,3363,2025 SHED codebook
+ppeduc5,ppeduc5,ordinal,Master’s degree or higher,5,2061,2025 SHED codebook
+ppinc7,ppinc7,ordinal,"Less than $10,000",1,472,2025 SHED codebook
+ppinc7,ppinc7,ordinal,"$10,000 to $24,999",2,1001,2025 SHED codebook
+ppinc7,ppinc7,ordinal,"$25,000 to $49,999",3,1874,2025 SHED codebook
+ppinc7,ppinc7,ordinal,"$50,000 to $74,999",4,1897,2025 SHED codebook
+ppinc7,ppinc7,ordinal,"$75,000 to $99,999",5,1638,2025 SHED codebook
+ppinc7,ppinc7,ordinal,"$100,000 to $149,999",6,2418,2025 SHED codebook
+ppinc7,ppinc7,ordinal,"$150,000 or more",7,3634,2025 SHED codebook
+ppemploy,ppemploy,nominal,Working full-time,1,6128,2025 SHED codebook
+ppemploy,ppemploy,nominal,Working part-time,2,1845,2025 SHED codebook
+ppemploy,ppemploy,nominal,Not working,3,4961,2025 SHED codebook
+D1I,D1I,binary,No,0,8740,2025 SHED codebook
+D1I,D1I,binary,Yes,1,4194,2025 SHED codebook
+ppmarit5,ppmarit5,nominal,Now married,1,6945,2025 SHED codebook
+ppmarit5,ppmarit5,nominal,Widowed,2,704,2025 SHED codebook
+ppmarit5,ppmarit5,nominal,Divorced,3,1318,2025 SHED codebook
+ppmarit5,ppmarit5,nominal,Separated,4,228,2025 SHED codebook
+ppmarit5,ppmarit5,nominal,Never married,5,3739,2025 SHED codebook
+pprent,pprent,nominal,Owned or being bought by you or someone in your household,1,9421,2025 SHED codebook
+pprent,pprent,nominal,Rented for cash,2,3310,2025 SHED codebook
+pprent,pprent,nominal,Occupied without payment of cash rent,3,203,2025 SHED codebook
+I9,I9,ordinal,Roughly the same amount each month,1,9303,2025 SHED codebook
+I9,I9,ordinal,Occasionally varies from month to month,2,2605,2025 SHED codebook
+I9,I9,ordinal,Varies quite often from month to month,3,1026,2025 SHED codebook
+I21_a,I21_a,ordinal,Decreased,1,1597,2025 SHED codebook
+I21_a,I21_a,ordinal,About the same,2,7286,2025 SHED codebook
+I21_a,I21_a,ordinal,Increased,3,4051,2025 SHED codebook
+ppethm,ppethm,nominal,"White, Non-Hispanic",1,8650,2025 SHED codebook
+ppethm,ppethm,nominal,"Black, Non-Hispanic",2,1509,2025 SHED codebook
+ppethm,ppethm,nominal,"Other, Non-Hispanic",3,767,2025 SHED codebook
+ppethm,ppethm,nominal,Hispanic,4,1758,2025 SHED codebook
+ppethm,ppethm,nominal,"2+ Races, Non-Hispanic",5,250,2025 SHED codebook
+EF1,EF1,binary,No,0,5607,2025 SHED codebook
+EF1,EF1,binary,Yes,1,7327,2025 SHED codebook
+I20,I20,ordinal,Less than your income,1,6683,2025 SHED codebook
+I20,I20,ordinal,The same as your income,2,3888,2025 SHED codebook
+I20,I20,ordinal,More than your income,3,2363,2025 SHED codebook
+K21_c,K21_c,binary,No,0,7967,2025 SHED codebook
+K21_c,K21_c,binary,Yes,1,4967,2025 SHED codebook
+BNPL1,BNPL1,binary,No,0,10930,2025 SHED codebook
+BNPL1,BNPL1,binary,Yes,1,2004,2025 SHED codebook
+ppreg4,ppreg4,nominal,Northeast,1,2227,2025 SHED codebook
+ppreg4,ppreg4,nominal,Midwest,2,2941,2025 SHED codebook
+ppreg4,ppreg4,nominal,South,3,4869,2025 SHED codebook
+ppreg4,ppreg4,nominal,West,4,2897,2025 SHED codebook
+ppreg9,ppreg9,nominal,New England,1,537,2025 SHED codebook
+ppreg9,ppreg9,nominal,Mid-Atlantic,2,1690,2025 SHED codebook
+ppreg9,ppreg9,nominal,East-North Central,3,2048,2025 SHED codebook
+ppreg9,ppreg9,nominal,West-North Central,4,893,2025 SHED codebook
+ppreg9,ppreg9,nominal,South Atlantic,5,2684,2025 SHED codebook
+ppreg9,ppreg9,nominal,East-South Central,6,722,2025 SHED codebook
+ppreg9,ppreg9,nominal,West-South Central,7,1463,2025 SHED codebook
+ppreg9,ppreg9,nominal,Mountain,8,1021,2025 SHED codebook
+ppreg9,ppreg9,nominal,Pacific,9,1876,2025 SHED codebook
+ppmsacat,ppmsacat,binary,Non-Metro,0,1817,2025 SHED codebook
+ppmsacat,ppmsacat,binary,Metro,1,11117,2025 SHED codebook
+ppstaten,state_id,nominal,ak,1,24,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,al,2,186,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ar,3,112,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,az,4,311,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ca,5,1302,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,co,6,218,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ct,7,149,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,dc,8,30,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,de,9,52,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,fl,10,857,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ga,11,394,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,hi,12,62,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ia,13,134,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,id,14,77,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,il,15,447,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,in,16,278,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ks,17,101,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ky,18,183,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,la,19,169,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ma,20,231,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,md,21,248,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,me,22,57,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,mi,23,412,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,mn,24,269,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,mo,25,249,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ms,26,89,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,mt,27,35,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,nc,28,415,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,nd,29,29,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ne,30,79,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,nh,31,48,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,nj,32,342,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,nm,33,90,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,nv,34,127,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ny,35,701,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,oh,36,561,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ok,37,133,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,or,38,162,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,pa,39,647,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ri,40,36,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,sc,41,216,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,sd,42,32,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,tn,43,264,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,tx,44,1049,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,ut,45,127,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,va,46,404,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,vt,47,16,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,wa,48,326,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,wi,49,350,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,wv,50,68,Local alphabetical state identifier (not official PPSTATEN)
+ppstaten,state_id,nominal,wy,51,36,Local alphabetical state identifier (not official PPSTATEN)

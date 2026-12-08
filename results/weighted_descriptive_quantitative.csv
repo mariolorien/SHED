@@ -1,0 +1,4 @@
+Variable,Description,Observations,Weighted_mean,Weighted_std,Minimum,Maximum
+ppage,Age,10347,48.59601726838424,18.176501091028584,18,98
+pphhsize,Household size,10347,2.8011153938270064,1.5116767436587506,1,12
+ppkid017,Number of children,10347,0.5335374526723919,1.0027855317087848,0,9

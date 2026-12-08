@@ -1,0 +1,5 @@
+Specification,Representation,Columns_with_intercept,Matrix_rank,Rank_deficiency,Full_column_rank
+A,Original,32,32,0,True
+A,Standardised,32,32,0,True
+B,Original,33,33,0,True
+B,Standardised,33,33,0,True

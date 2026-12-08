@@ -1,0 +1,5 @@
+Specification,Representation,Observations,Predictors,Columns_with_intercept,Matrix_rank,Rank_deficiency,Full_column_rank,Largest_singular_value,Smallest_singular_value,Condition_number
+A,Original,10347,31,32,32,0,True,5549.087314946488,12.051026277049392,460.46595429921695
+A,Standardised,10347,31,32,32,0,True,179.40838830340888,42.23724815416037,4.2476344019523244
+B,Original,10347,32,33,33,0,True,5561.826424628157,11.954078996633829,465.2659921516599
+B,Standardised,10347,32,33,33,0,True,179.40885814328914,42.21375311925263,4.250009650562562
