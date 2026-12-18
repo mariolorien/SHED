@@ -1,0 +1,2 @@
+Observations,Parameters,Converged,Iterations,Max_absolute_score,Observed_weighted_probability,Predicted_weighted_probability,Absolute_probability_difference,Minimum_predicted_probability,Maximum_predicted_probability
+10347,33,True,5,6.275513442233205e-11,0.5485186454829305,0.5485186454829307,2.220446049250313e-16,0.013677639179952737,0.9611576945469715

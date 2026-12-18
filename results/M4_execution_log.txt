@@ -1,0 +1,26 @@
+Working directory: /Users/mario/Desktop/SHED_Research
+statsmodels: 0.15.0
+Training observations: 10347 Outcome counts: {0: 8744, 1: 1603}
+Specification A: 32 parameters, 6 iterations; max score=1.05e-10; log loss=0.406546382
+Specification B: 33 parameters, 6 iterations; max score=2.23e-10; log loss=0.406507252
+
+VALIDATION
+ Specification     N  Parameters  Converged  IRLS_iterations  Max_abs_score  Minimum_information_eigenvalue  Minimum_covariance_eigenvalue  Covariance_weight_scale_error  Minimum_probability  Maximum_probability  Observed_weighted_probability  Predicted_weighted_probability  Aggregate_probability_error  Training_log_loss  Training_Brier  Max_APC_gradient_error  Validation_passed
+            A 10347          32       True                6   1.054773e-10                       20.103781                   3.363656e-07                   7.285839e-16             0.016172             0.696424                       0.165459                        0.165459                 2.775558e-16           0.406546        0.125890            1.235776e-10               True
+            B 10347          33       True                6   2.231135e-10                       19.799748                   3.346658e-07                   1.748601e-15             0.015762             0.701358                       0.165459                        0.165459                 4.440892e-16           0.406507        0.125884            1.107097e-10               True
+
+FL0 COEFFICIENT
+ Variable  Coefficient  Robust_SE   Wald_z  P_value  CI_lower  CI_upper  Odds_ratio  OR_CI_lower  OR_CI_upper
+     FL0    -0.009699   0.012073 -0.80333 0.421784 -0.033363  0.013965    0.990348     0.967188     1.014063
+
+FL0 AVERAGE PROBABILITY CONTRAST
+ Specification Variable                         Comparison             Contrast_type  N_eligible  Eligible_weight_share       P0       P1  Effect_pp  Robust_SE_pp    Wald_z  P_value  CI_lower_pp  CI_upper_pp
+            B      FL0 Financial risk tolerance: +1 point Average one-unit increase       10069               0.971653 0.165563 0.164348  -0.121501      0.151009 -0.804597 0.421052    -0.417474     0.174471
+
+ADJUSTED PROBABILITIES AT 0, 5, 10
+  FL0     N  Probability  Robust_SE  CI_lower  CI_upper
+   0 10347     0.170003   0.006948  0.156817  0.184057
+   5 10347     0.163869   0.004259  0.155691  0.172388
+  10 10347     0.157901   0.009931  0.139396  0.178352
+Results: /Users/mario/Desktop/SHED_Research/results Figures: /Users/mario/Desktop/SHED_Research/figures
+Training only; no test predictions or test evaluation.

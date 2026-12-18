@@ -1,0 +1,3 @@
+"Specification","N","Parameters","Max_saved_probability_error","Max_gradient_error","Minimum_baseline_logit_gap","Max_contrast_sum_error_pp","Minimum_counterfactual_logit_gap"
+"A",10347,43,1.83186799063151e-15,5.48733947169922e-09,0.542317915602493,5.15143483426073e-13,0.542317915602493
+"B",10347,44,1.77635683940025e-15,5.41103162277068e-09,0.543403668406552,5.47117906535277e-13,0.543403668406551

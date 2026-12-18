@@ -1,0 +1,2 @@
+"Specification","N","Parameters","IRLS_iterations","Max_iterations","Warnings","Minimum_covariance_eigenvalue","Minimum_probability","Maximum_probability","Max_probability_sum_error","Max_VGAM_probability_error","Minimum_training_logit_gap","Training_crossings","Support_combinations","Minimum_support_logit_gap","Support_crossings","Validation_passed"
+"A",10347,43,13,250,0,1.32718152006023e-07,0.0450793497305434,0.857501855798845,2.22044604925031e-16,3.75255382323303e-14,0.542317915602497,0,63,0.542317915602498,0,TRUE

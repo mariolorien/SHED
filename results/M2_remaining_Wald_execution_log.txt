@@ -1,0 +1,127 @@
+Working directory: /Users/mario/Desktop/SHED_Research 
+survey version: 4.5 
+
+Specification A : 20694 stacked rows; 64 diagnostic parameters
+
+Specification B : 20694 stacked rows; 66 diagnostic parameters
+
+JOINT TESTS BY SOCIOECONOMIC CONSTRUCT
+ Specification    Group          Construct DF    Wald_statistic
+             A    ppage                Age  1 2.907078490169352
+             A pphhsize     Household size  1 0.533422429968896
+             A ppkid017 Number of children  1 4.495418234377271
+             A ppgender             Gender  1 6.520278600740304
+             A      D1I         Retirement  1 1.584746812039259
+             A  ppeduc5          Education  4 5.619861657270798
+             A ppemploy  Employment status  2 1.347307191005702
+             A ppmarit5     Marital status  4 6.626991561025896
+             A   pprent     Housing tenure  2 1.370152492629224
+             A   ppethm          Ethnicity  4 0.787801019361820
+             B    ppage                Age  1 2.956067211035522
+             B pphhsize     Household size  1 0.445773684044719
+             B ppkid017 Number of children  1 4.675355340324268
+             B ppgender             Gender  1 7.250699173439051
+             B      D1I         Retirement  1 1.576392502013742
+             B  ppeduc5          Education  4 5.365015061573271
+             B ppemploy  Employment status  2 1.445720047441111
+             B ppmarit5     Marital status  4 6.739226403893809
+             B   pprent     Housing tenure  2 1.383036068555241
+             B   ppethm          Ethnicity  4 0.766131039846682
+             P_value       P_value_Holm Reject_Holm_5pct
+ 0.08819149892664030 0.7055319914131224            FALSE
+ 0.46517154219194518 1.0000000000000000            FALSE
+ 0.03398579924745693 0.3058721932271124            FALSE
+ 0.01066512947618316 0.1066512947618316            FALSE
+ 0.20807827632279921 1.0000000000000000            FALSE
+ 0.22939272341239919 1.0000000000000000            FALSE
+ 0.50984241280986986 1.0000000000000000            FALSE
+ 0.15696269408161029 1.0000000000000000            FALSE
+ 0.50405179601781569 1.0000000000000000            FALSE
+ 0.94007598650637669 1.0000000000000000            FALSE
+ 0.08555580535267152 0.6844464428213721            FALSE
+ 0.50434882761050803 1.0000000000000000            FALSE
+ 0.03059837206113904 0.2753853485502513            FALSE
+ 0.00708734114103304 0.0708734114103304            FALSE
+ 0.20928109063664474 1.0000000000000000            FALSE
+ 0.25185201238436922 1.0000000000000000            FALSE
+ 0.48536212181778032 1.0000000000000000            FALSE
+ 0.15032754850528510 1.0000000000000000            FALSE
+ 0.50081523703104036 1.0000000000000000            FALSE
+ 0.94293012930765308 1.0000000000000000            FALSE
+ Max_abs_slope_difference
+      0.00418967670557932
+      0.02001742539415871
+      0.08741687855655579
+      0.14097983164023192
+      0.12507564506131183
+      0.16227367537384907
+      0.09128855504519363
+      0.15948002580445858
+      0.25194936231968729
+      0.05480953811556550
+      0.00422726638387905
+      0.01837360134611300
+      0.08927060153863607
+      0.15186693305566737
+      0.12480229125107725
+      0.15697193603692844
+      0.09458263677909086
+      0.16064901922886674
+      0.25340482024538463
+      0.05385655149401601
+
+OMNIBUS TESTS AND SEPARATE FL0 CHECK
+ Specification                          Group DF      Wald_statistic
+             A       All slopes (original PO) 31 218.141418873866485
+             A          Income-related slopes 10 161.260926792147018
+             A Remaining socioeconomic slopes 21  46.301490265105024
+             B       All slopes (original PO) 32 220.072485832956517
+             B          Income-related slopes 10 158.790732136915125
+             B Remaining socioeconomic slopes 21  47.001407824421513
+             B All remaining slopes incl. FL0 22  47.087143114838767
+             B   FL0 (planned separate check)  1   0.780516684905996
+              P_value Max_abs_slope_difference Reject_nominal_5pct
+ 5.18071470280146e-30      0.50582018432030784                TRUE
+ 1.77922069738860e-29      0.50582018432030784                TRUE
+ 1.16497989709479e-03      0.25194936231968729                TRUE
+ 6.04430385067095e-30      0.50694452907041332                TRUE
+ 5.75642959164530e-29      0.50694452907041332                TRUE
+ 9.38713403473778e-04      0.25340482024538463                TRUE
+ 1.42972132184113e-03      0.25340482024538463                TRUE
+ 3.76983165758236e-01      0.00961645920420642               FALSE
+
+A/B COMPARISON
+    Group DF    P_value_Holm_A     P_value_Holm_B Reject_in_both
+    ppage  1 0.705531991413122 0.6844464428213721          FALSE
+ pphhsize  1 1.000000000000000 1.0000000000000000          FALSE
+ ppkid017  1 0.305872193227112 0.2753853485502513          FALSE
+ ppgender  1 0.106651294761832 0.0708734114103304          FALSE
+      D1I  1 1.000000000000000 1.0000000000000000          FALSE
+  ppeduc5  4 1.000000000000000 1.0000000000000000          FALSE
+ ppemploy  2 1.000000000000000 1.0000000000000000          FALSE
+ ppmarit5  4 1.000000000000000 1.0000000000000000          FALSE
+   pprent  2 1.000000000000000 1.0000000000000000          FALSE
+   ppethm  4 1.000000000000000 1.0000000000000000          FALSE
+ Reject_in_either
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+
+Individual differences for groups rejected in either specification
+ Specification Group Variable   Beta_comparison_1   Beta_comparison_2
+             B   FL0      FL0 -0.0227600353919832 -0.0131435761877768
+          Difference Robust_SE_difference   P_value_nominal    CI_lower_nominal
+ 0.00961645920420642   0.0108848913374816 0.376983165758236 -0.0117175357928895
+   CI_upper_nominal Ratio_of_cumulative_ORs
+ 0.0309504542013024        1.00966284592077
+
+Joint Wald diagnostics saved successfully.
+No new models fitted. No reserved test observations accessed.
+Review the group results before choosing additional restrictions to relax.

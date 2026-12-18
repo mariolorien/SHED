@@ -1,0 +1,110 @@
+Working directory: /Users/mario/Desktop/SHED_Research 
+Training observations: 10347 
+
+MULTINOMIAL SPECIFICATION A 
+ Specification     N Parameters Newton_iterations Converged    Max_scaled_score
+             A 10347         64                 5      TRUE 3.9768980209659e-12
+ Min_information_eigenvalue Min_covariance_eigenvalue    Min_probability
+         0.0177515138691575      1.51864127079814e-07 0.0391074766120694
+   Max_probability Max_probability_sum_error Max_parameter_mapping_error
+ 0.867680868527132      2.22044604925031e-16        4.44089209850063e-16
+ Score_derivative_error Hessian_derivative_error
+   8.36645613899734e-11     5.36960753638738e-11
+ Max_aggregate_probability_error Training_log_loss
+            4.05897537802957e-12  0.94099934200731
+
+MULTINOMIAL SPECIFICATION B 
+ Specification     N Parameters Newton_iterations Converged
+             B 10347         66                 5      TRUE
+     Max_scaled_score Min_information_eigenvalue Min_covariance_eigenvalue
+ 4.10709454726904e-12         0.0177233219404813      1.51252588003024e-07
+    Min_probability   Max_probability Max_probability_sum_error
+ 0.0394839904981713 0.870919767064218      3.33066907387547e-16
+ Max_parameter_mapping_error Score_derivative_error Hessian_derivative_error
+        3.33066907387547e-16   6.23105109176514e-11     5.49757184220567e-11
+ Max_aggregate_probability_error Training_log_loss
+             4.1359138336361e-12 0.940639266650926
+
+VALIDATION
+ Specification     N Parameters Newton_iterations Converged
+             A 10347         64                 5      TRUE
+             B 10347         66                 5      TRUE
+     Max_scaled_score Min_information_eigenvalue Min_covariance_eigenvalue
+ 3.97689802096590e-12         0.0177515138691575      1.51864127079814e-07
+ 4.10709454726904e-12         0.0177233219404813      1.51252588003024e-07
+    Min_probability   Max_probability Max_probability_sum_error
+ 0.0391074766120694 0.867680868527132      2.22044604925031e-16
+ 0.0394839904981713 0.870919767064218      3.33066907387547e-16
+ Max_parameter_mapping_error Score_derivative_error Hessian_derivative_error
+        4.44089209850063e-16   8.36645613899734e-11     5.36960753638738e-11
+        3.33066907387547e-16   6.23105109176514e-11     5.49757184220567e-11
+ Max_aggregate_probability_error Training_log_loss Max_APC_gradient_error
+            4.05897537802957e-12 0.940999342007310   1.46916878662751e-09
+            4.13591383363610e-12 0.940639266650926   1.50943524346303e-09
+ Max_contrast_sum_error_pp Min_counterfactual_probability
+      5.39124300757976e-13             0.0361843375939735
+      6.87450096847897e-13             0.0328113985141273
+
+WEIGHTED TRAINING LOG LOSS
+ Specification PO_parameters PPO_parameters PO_training_log_loss
+             A            33             43    0.952611413149729
+             B            34             44    0.952245102355538
+ PPO_training_log_loss         Improvement MNL_parameters MNL_training_log_loss
+     0.943390619104785 0.00922079404494403             64     0.940999342007310
+     0.943052711399022 0.00919239095651625             66     0.940639266650926
+ PPO_minus_MNL_log_loss
+    0.00239127709747555
+    0.00241344474809635
+
+JOINT WALD TEST OF FL0
+ Specification Variable   Wald_statistic DF            P_value
+             B      FL0 6.30736647577405  2 0.0426945826044292
+
+FL0 PROBABILITY CONTRASTS (pp)
+ Category N_eligible_MNL      Effect_pp_PPO      Effect_pp_MNL
+     Less          10069  0.453348657215591  0.503974719063216
+    Equal          10069 -0.171588635991976 -0.330940409676139
+     More          10069 -0.281760021223673 -0.173034309386946
+    CI_lower_pp_MNL   CI_upper_pp_MNL        P_value_MNL
+  0.110780079665523 0.897169358460909 0.0119990819546750
+ -0.701263003921603 0.039382184569324 0.0798545884242241
+ -0.488703550830688 0.142634932056795 0.2826633382180048
+ Difference_MNL_minus_PPO_pp
+           0.050626061847625
+          -0.159351773684163
+           0.108725711836727
+
+STANDARDISED PROBABILITIES AT FL0 = 0, 5, 10
+ FL0 Category   Probability_PPO   Probability_MNL Difference_MNL_minus_PPO_pp
+   0    Equal 0.307764225259627 0.314077716419538         0.63134911599113663
+   0     Less 0.495910212560598 0.493332213399194        -0.25779991614042763
+   0     More 0.196325562179779 0.192590070181276        -0.37354919985034540
+  10    Equal 0.290233736190253 0.280892257274863        -0.93414789153900557
+  10     Less 0.541391243072159 0.543907999520145         0.25167564479859905
+  10     More 0.168375020737597 0.175199743204997         0.68247224673999851
+   5    Equal 0.299350868556312 0.297402205628933        -0.19486629273786638
+   5     Less 0.518696842732087 0.518681804527422        -0.00150382046653075
+   5     More 0.181952288711604 0.183915989843652         0.19637011320476905
+
+SESSION INFORMATION
+R version 4.5.3 (2026-03-11)
+Platform: aarch64-apple-darwin20.0.0
+Running under: macOS 27.0.1
+
+Matrix products: default
+BLAS/LAPACK: /Users/mario/miniforge3/envs/shed-r/lib/libopenblas.0.dylib;  LAPACK version 3.12.0
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: Europe/London
+tzcode source: system (macOS)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.5.3 tools_4.5.3   
+
+Numerical outputs saved to: /Users/mario/Desktop/SHED_Research/results 
+Only multinomial models fitted; previous PPO files unchanged. No held-out evaluation.
